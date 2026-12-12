@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme { --font-sans: Inter, system-ui, sans-serif; --color-ink:#171923; --color-muted:#667085; --color-accent:#F5C542; --color-line:#E5E7EB; --color-danger:#DC4545; --color-ok:#16A36A; }
+body { background:#F7F8FA; color:#171923; }
+.card { background:#fff; border:1px solid #E5E7EB; border-radius:14px; padding:20px; box-shadow:0 1px 3px #1719230a; }
+.input { display:block; width:100%; margin-top:4px; border:1px solid #E5E7EB; border-radius:8px; padding:8px 10px; background:#fff; color:#171923; }
+.btn { display:inline-flex; align-items:center; gap:6px; border:1px solid #E5E7EB; background:#fff; border-radius:9px; padding:8px 14px; font-weight:600; font-size:14px; cursor:pointer; transition:transform .1s, filter .15s; }
+.btn:hover { filter:brightness(.96); } .btn:active { transform:scale(.97); }
+.primary { background:#F5C542; border-color:#F5C542; }
+:focus-visible { outline:2px solid #171923; outline-offset:2px; }
+.slate { height:10px; background:repeating-linear-gradient(135deg,#171923 0 18px,#F5C542 18px 36px); }
+@media print { body{background:#fff} .slate,.sheet{print-color-adjust:exact;-webkit-print-color-adjust:exact} .sheet{border:0;box-shadow:none} tr{break-inside:avoid} }
